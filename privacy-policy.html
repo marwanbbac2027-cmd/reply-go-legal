@@ -19,17 +19,17 @@
 <h1>Privacy Policy</h1>
 <p class="meta">Last updated: December 20, 2026</p>
 <div class="card">
-<p>This policy explains how <strong>Reply go</strong> (the &ldquo;App&rdquo;), operated by <mark class="todo">{{OPERATOR_NAME}}</mark> (&ldquo;we&rdquo;, &ldquo;us&rdquo;), handles information when a person sends a message to a Facebook Page that uses the App through the Meta Messenger Platform.</p>
+<p>This policy explains how <strong>Reply go</strong> (the &ldquo;App&rdquo;), operated by Reply go Team (&ldquo;we&rdquo;, &ldquo;us&rdquo;), handles information when a person sends a message to a Facebook Page that uses the App through the Meta Messenger Platform.</p>
 
 <h2>1. What the App does</h2>
 <p>The App receives notifications from Meta when a person sends a message to a connected Facebook Page, and sends one fixed automatic reply through Messenger. It does not read, analyse or build profiles from message content.</p>
 
 <h2>2. Information we process</h2>
 <ul>
-  <li><strong>Page-scoped user ID (PSID):</strong> an identifier Meta assigns to a person for a specific Page. It is needed to address the reply.</li>
-  <li><strong>Message event metadata:</strong> the message ID, event timestamp and event type. We use them to avoid replying twice to the same event.</li>
+  <li><strong>Page-scoped user ID (PSID):</strong> an identifier Meta assigns to a person for a specific Page. The App uses it only to address the reply and does not write it to its logs or keep it afterwards.</li>
+  <li><strong>Message event metadata:</strong> the message ID, event timestamp and event type. The message ID is remembered briefly to avoid replying twice to the same message.</li>
   <li><strong>Message content:</strong> the webhook notification may include the text or attachments a person sent. The App does not store them and does not use them to choose the reply.</li>
-  <li><strong>Operational logs:</strong> event type, time, and whether the reply succeeded or failed. Logs do not contain message content.</li>
+  <li><strong>Operational logs:</strong> event type, time, and whether the reply succeeded or failed (with an error code if it failed). Logs do not contain message content, PSIDs or access tokens.</li>
 </ul>
 <p>We do not request your name, email address, phone number, location or any other profile data, and we do not use cookies or tracking on this website.</p>
 
@@ -45,8 +45,8 @@
 
 <h2>5. How long we keep data</h2>
 <ul>
-  <li><strong>Duplicate-prevention records</strong> (PSID and message ID) are kept only in memory for up to 24 hours and are then discarded.</li>
-  <li><strong>Operational logs</strong> are kept for no longer than 30 days.</li>
+  <li><strong>Duplicate-prevention records</strong> (message IDs only) are kept only in the App's memory for up to 24 hours, and are also lost whenever the App restarts. They are never written to a file or database.</li>
+  <li><strong>Operational logs</strong> are written by the App to the standard output of the hosting platform. The App does not set a retention period for them; how long they remain available is determined by the hosting provider's settings.</li>
   <li>Message content is not stored.</li>
 </ul>
 <p>Messages themselves remain in your Messenger conversation with the Page and are governed by Meta's policies.</p>
@@ -61,7 +61,7 @@
 <p>No online service can guarantee absolute security, but we work to protect the information we process.</p>
 
 <h2>7. Your choices and rights</h2>
-<p>You may ask us to delete the data we hold about you. See <a href="data-deletion.html">Data Deletion Instructions</a>. Depending on where you live, you may also have rights to access, correct or restrict the processing of your data; contact us at <mark class="todo">{{CONTACT_EMAIL}}</mark> and we will respond promptly. You can also stop receiving replies by blocking or muting the Page in Messenger.</p>
+<p>You may ask us to delete the data we hold about you. See <a href="data-deletion.html">Data Deletion Instructions</a>. Depending on where you live, you may also have rights to access, correct or restrict the processing of your data; contact us at <a href="mailto:Metabot01@outlook.sa">Metabot01@outlook.sa</a> and we will respond promptly. You can also stop receiving replies by blocking or muting the Page in Messenger.</p>
 
 <h2>8. Children</h2>
 <p>The App is not directed to children under 13 (or the minimum age required in your country), and we do not knowingly process their data.</p>
@@ -70,7 +70,7 @@
 <p>We may update this policy. The &ldquo;Last updated&rdquo; date shows when it last changed. Material changes will be published on this page.</p>
 
 <h2>10. Contact</h2>
-<p><mark class="todo">{{OPERATOR_NAME}}</mark><br>Email: <mark class="todo">{{CONTACT_EMAIL}}</mark></p>
+<p>Reply go Team<br>Email: <a href="mailto:Metabot01@outlook.sa">Metabot01@outlook.sa</a></p>
 </div>
 </main>
 <footer class="wrap site-footer">
